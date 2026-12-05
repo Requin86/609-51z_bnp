@@ -26,6 +26,10 @@ ul {
     padding: 0;
 }
 
+.text-right {
+    text-align: right;
+}
+
 button {
     padding: 0;
     background: none;
@@ -35,6 +39,10 @@ button {
 a {
     color: #000000;
     text-decoration: none;
+}
+
+button {
+    cursor: pointer;
 }
 
 .button_light-sm {
@@ -68,4 +76,12 @@ a {
     line-height: 24px;
     font-weight: 400;
     color: #FFFFFF;
+}
+
+.button_icon {
+    padding: 12px;
+
+    img {
+        vertical-align: middle;
+    }
 }
