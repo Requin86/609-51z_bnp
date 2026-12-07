@@ -3,7 +3,7 @@
     padding: 180px 0 96px;
 
     @media (max-width: $breakpoint-md) {
-        padding: 60px 0;
+        padding: 121px 0 60px;
     }
 }
 
@@ -33,7 +33,7 @@
     }
 }
 
-.promo__group h1{
+.promo__group h1 {
     font-size: 64px;
     line-height: 119%;
     font-weight: 600;

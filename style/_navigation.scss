@@ -1,4 +1,4 @@
-.desktop-navigation {
+.desktop-navigation, .mobile-navigation {
     position: fixed;
     width: 100%;
     background-color: $white;
@@ -17,7 +17,7 @@
     }
 }
 
-.desktop-navigation__list {
+.navigation__list {
     display: flex;
     gap: 50px;
 
@@ -26,11 +26,11 @@
     }
 }
 
-.desktop-navigation__list-element_active {
+.navigation__list-element_active {
     font-weight: 500;
 }
 
-.desktop-navigation__buttons {
+.navigation__buttons {
     display: flex;
     gap: 14px;
 }
