@@ -39,6 +39,7 @@ body {
 @media (max-width: 576px) {
   .container {
     max-width: 100%;
+    padding: 0 12px;
   }
 }
 
@@ -104,13 +105,21 @@ button {
 }
 
 .desktop-navigation {
+  position: fixed;
+  width: 100%;
+  background-color: #FFFFFF;
+  z-index: 1;
+  box-shadow: 0 0 35px rgba(171, 190, 209, 0.2);
+}
+
+.desktop-navigation__wrap {
   padding: 22px 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 @media (max-width: 992px) {
-  .desktop-navigation {
+  .desktop-navigation__wrap {
     display: none;
   }
 }
@@ -136,7 +145,7 @@ button {
 
 .promo {
   background: #F5F7FA;
-  padding: 96px 0;
+  padding: 180px 0 96px;
 }
 @media (max-width: 768px) {
   .promo {
@@ -161,6 +170,12 @@ button {
 @media (max-width: 768px) {
   .promo__content {
     flex-direction: column-reverse;
+  }
+}
+@media (max-width: 576px) {
+  .promo__content img {
+    width: 100%;
+    padding: 0 17px;
   }
 }
 
@@ -224,6 +239,11 @@ button {
   text-align: center;
   margin-bottom: 32px;
 }
+@media (max-width: 576px) {
+  .clients p {
+    margin-bottom: 40px;
+  }
+}
 
 .clients__logos {
   display: flex;
@@ -243,6 +263,14 @@ button {
     row-gap: 16px;
   }
 }
+@media (max-width: 576px) {
+  .clients__logos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    margin: 0 72px;
+  }
+}
 
 .manage {
   padding: 50px 0;
@@ -253,11 +281,17 @@ button {
     padding: 40px 0;
   }
 }
+@media (max-width: 576px) {
+  .manage {
+    letter-spacing: 0;
+    padding: 80px 0;
+  }
+}
 
 .manage h2 {
   text-align: center;
   font-size: 36px;
-  line-height: 44px;
+  line-height: 122%;
   font-weight: 600;
   color: #4D4D4D;
   margin-bottom: 8px;
@@ -290,6 +324,11 @@ button {
     width: 400px;
     margin: 0 auto;
     gap: 16px;
+  }
+}
+@media (max-width: 576px) {
+  .manage__cards {
+    width: 100%;
   }
 }
 
@@ -386,6 +425,11 @@ button {
   margin-bottom: 24px;
   font-size: 20px;
 }
+@media (max-width: 576px) {
+  .footer__item h4 {
+    font-size: 16px;
+  }
+}
 .footer__item .footer__item-links {
   display: flex;
   flex-direction: column;
@@ -422,6 +466,11 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+}
+@media (max-width: 576px) {
+  .footer__form {
+    width: 100%;
+  }
 }
 .footer__form label {
   width: 100%;

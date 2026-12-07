@@ -23,6 +23,10 @@
 .clients p {
     text-align: center;
     margin-bottom: 32px;
+
+    @media (max-width: $breakpoint-sm) {
+        margin-bottom: 40px;
+    }
 }
 
 .clients__logos {
@@ -38,5 +42,12 @@
         flex-wrap: wrap;
         column-gap: 26px;
         row-gap: 16px;
+    }
+
+    @media (max-width: $breakpoint-sm) {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        justify-items: center;
+        margin: 0 72px;
     }
 }
